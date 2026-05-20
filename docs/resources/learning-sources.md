@@ -25,7 +25,7 @@ _To fill._
 - [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices)
 ## Newsletters
 
-_To fill._
+- [Quantization Explained](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization)
 
 ## Communities
 
