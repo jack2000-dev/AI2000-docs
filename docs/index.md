@@ -1,5 +1,12 @@
 # AI2000 Docs
 
+!!! info "Archived Reference"
+    This knowledge base is kept as a frozen reference archive. Active replacements live in:
+
+    - **[Quantization Lab](https://jack2000-dev.github.io/labs/quantization/)** — interactive FP32 → INT2 weight quantization, outlier distortion, and VRAM calculator
+    - **[jack2000-dev.github.io](https://jack2000-dev.github.io/)** — portfolio and interactive visual labs
+    - **[jack2000-dev/skills](https://github.com/jack2000-dev/skills)** — portable AI agent skills (`npx skills add jack2000-dev/skills`)
+
 A personal knowledge base for AI tips, resources, and patterns I've found useful — from foundations to day-to-day workflow.
 
 > Storing what works. Skipping what doesn't.
@@ -30,4 +37,4 @@ Not a tutorial site. Not exhaustive. Just signal.
 ## See also
 
 - [JACK2000-dev Pages](https://jack2000-dev.github.io/)
-- [DAB](https://jack2000-dev.github.io/DAB/) - Data Analysis Bible
+- [TDB](https://jack2000-dev.github.io/TDB/) - The Data Bible (archived)
